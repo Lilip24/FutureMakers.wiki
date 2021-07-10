@@ -1,24 +1,24 @@
 Welcome to the FutureMakers wiki!
 
-## # Day 1 (July 6, 2021):
+### ## # Day 1 (July 6, 2021):
 Today, I refreshed myself on my Python skills and reviewed the rest of the Ramp Up document to get ready for the future.
 
 _**Reflection Activity: Reflect on what you hope to learn in this program.**_
 I hope to master my skills on Python and using GitHub (!), along with the core of AI, Machine Learning Model Development and Neural Networks. There is so much to explore, so I am genuinely excited for the next few weeks. 
 
-## # Day 2 (July 7, 2021):
+### ## # Day 2 (July 7, 2021):
 Today I attended Dr. David Kong's Leadership and Storytelling Workshop, which allowed me to become closer with some of my peers. I also met my team and mentor, Elle, today, and I look forward to working/creating with them soon!
 
 _**Reflection Activity: Reflect on what you learned in Dr. David Kong’s leadership seminar about yourself, the world, and what are your unique contributions to your community.**_
 I learned Dr. Kong's storytelling framework: Challenge, Choice and Outcome, and the importance of zoning in on one major moment to describe your feelings, motivations and dreams for the future. I was surprised by the other scholars' storytelling abilities, and my own! I loved one of my peer's comments: 'everyone has an impactful story to share within them, no matter their age or experience', which I think is incredibly true. 
 
-## # Day 3 (July 8, 2021):
+### ## # Day 3 (July 8, 2021):
 Today I re-learned the basics of ML and Neural Networks. I also attended a Diversity, Equity and Inclusion Seminar by Salila Yoon, where we learned the importance of inclusion and how to include others in different situations.
 
 _**Reflection Activity: 1. What is the difference between supervised and unsupervised learning?  2. Describe why the following statement is FALSE: Scikit-Learn has the power to visualize data without a Graphviz, Pandas, or other data analysis libraries.**_
 (1) The difference between supervised and unsupervised learning is pretty important to the study of ML. Supervised machine learning is when the program is trained on a set of preset training examples, which allow it to learn, become more accurate and reach a conclusion when given new data. Unsupervised machine learning is when the program is given simply given data and must discover patterns/relationships within that. (2) Scikit-Learn does not have the power to visualize data without Graphviz, Pandas, or other data analysis libraries, because it is solely focused on data modeling. It cannot load, handle, manipulate, visualize or analyze the data. Therefore, it is necessary to use many other libraries for the remaining steps. 
 
-## # Day 4 (July 9, 2021):
+### ## # Day 4 (July 9, 2021):
 Today I continued working on my first project, the Iris Data Set Project aka my Intro to Scikit-learn, and uploading it to GitHub! I also read through the article on Deep Learning models and neural networks, and actually understood the difference between traditional ML and DL. 
 
 _**Reflection Activity: Think about a real-world problem and see if you can find a dataset that has the characteristics of the data of that problem.**_
