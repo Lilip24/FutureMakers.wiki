@@ -1,7 +1,5 @@
 Welcome to the FutureMakers wiki!
 
-Responses + Reflections:
-
 # Day 1 (July 6, 2021):
 Today, I refreshed myself on my Python skills and reviewed the rest of the Ramp Up document to get ready for the future.
 **Reflection Activity: Reflect on what you hope to learn in this program**
