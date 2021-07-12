@@ -29,5 +29,5 @@ Dataset - Just with a quick Google Search, I've already found two datasets: http
 
 Solution + Algorithm - By predicting the location, magnitude and intensity of a Tsunami, thousands of lives can be saved. A Deep Learning Model could be trained to recognize patterns in previous Tsunamis and predict the next one in real time. I believe we could use Recurrent Neural Networks, or Convolutional Neural Networks, to process text, video and image samples from these datasets.
 
-### Weekend (July 10 + 11, 2021)
+### Day 5+6 - Weekend (July 10 + 11, 2021)
 Over the Weekend, I read the article on Ethics in Machine Learning and took in-depth notes. I hope this is only the beginning of our studies about Ethical CS and AI, as it is an essential part in the discussion of Machine Learning as a whole. After improving the functions of my code, I also re-uploaded my Iris Data Set Project from Friday. 
