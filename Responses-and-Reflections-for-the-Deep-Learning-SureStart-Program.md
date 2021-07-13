@@ -31,3 +31,11 @@ Solution + Algorithm - By predicting the location, magnitude and intensity of a 
 
 ### Day 5+6 - Weekend (July 10 + 11, 2021)
 Over the Weekend, I read the article on Ethics in Machine Learning and took in-depth notes. I hope this is only the beginning of our studies about Ethical CS and AI, as it is an essential part in the discussion of Machine Learning as a whole. After improving the functions of my code, I also re-uploaded my Iris Data Set Project from Friday. 
+
+### Day 7 (July 12, 2021)
+Today was pretty tough! I read through the two articles/tutorials introducing TensorFlow and Keras, but I had a lot of trouble downloading importing TensorFLow, which required lots of troubleshooting and researching to resolve. Luckily, I got it finished! 
+
+_**Reflection Activity: 1. What are 'Tensors' and what are they used for in Machine Learning? 2. What did you notice about the computations that you ran in the TensorFlow programs/models in the tutorial?**_
+1. Tensors are multidimensional arrays with a uniform type. They can contain floats, integers, complex numbers and strings. They have shape, rank, dimension and size. I believe they are used to perform/calculate operations and to display multi-dimensional data. 2. I noticed that prior to giving data to the ML model, it needed to be manipulated into becoming more equal or 'standard'.
+
+### Day 8 (July 13, 2021)
