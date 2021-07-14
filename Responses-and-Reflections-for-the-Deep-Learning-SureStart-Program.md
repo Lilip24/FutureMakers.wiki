@@ -39,3 +39,7 @@ _**Reflection Activity: 1. What are 'Tensors' and what are they used for in Mach
 (1) Tensors are multidimensional arrays with a uniform type. They can contain floats, integers, complex numbers and strings. They have shape, rank, dimension and size. I believe they are used to perform/calculate operations and to display multi-dimensional data. (2) I noticed that prior to giving data to the ML model, it needed to be manipulated into becoming more equal or 'standard'.
 
 ### Day 8 (July 13, 2021)
+Today I learned more about the specifics of Neural Networks: weights, biases, functions, different types, etc. I also started developing my first NN model, using a Sarcasm Dataset, but ran into a few errors.
+
+### Day 9 (July 14, 2021)
+Today, I continued with yesterday's NN project, and began the lesson plan on CNNs.
