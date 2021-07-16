@@ -42,10 +42,13 @@ _**Reflection Activity: 1. What are 'Tensors' and what are they used for in Mach
 Today I learned more about the specifics of Neural Networks: weights, biases, functions, different types, etc. I also started developing my first NN model, using a Sarcasm Dataset, but ran into a few errors.
 
 ### Day 9 (July 14, 2021)
-Today, I continued with yesterday's NN project with the Sarcasm Dataset, and also read through the cheat sheet on CNNs from the self-studying curriculum.
+Today, I continued with yesterday's NN project with the Sarcasm Dataset, and also read through the cheat sheet on CNNs from the self-studying curriculum. It's so exciting to actually see all these concepts and words in an actual machine learning model, and to know that I (somewhat) made it! I can't wait to keep making more projects like these.
 
 ### Day 10 (July 15, 2021)
-I read through the article the confusion matrixes in ML, and focused on completing the Convolutional Neural Network Tutorial on Kaggle from Day 9. 
+I read through the article the confusion matrixes in ML, and focused on completing the Convolutional Neural Network Tutorial on Kaggle from Day 9. This tutorial was so clear and through, and I defitenly understand more about CNNs now. It was also interesting to see the Confusion matrix analytics and how helpful they can be in real life, because I was a bit confused after reading the article. 
 
 ### Day 11 (July 16, 2021)
-Today, I worked on getting all my Day 10 work done: 
+Today, I worked on getting all my Day 10 work done: reading through the presentation on algorithmic bias of AI from Stanford and Google AI, playing Survival of the Best Fit and researching more about how AI impacts human resources and hiring processes. 
+
+_**Reflection Activity: 1. How do you think Machine Learning or AI concepts were utilized in the design of this game? 2. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model.**_
+(1) 
