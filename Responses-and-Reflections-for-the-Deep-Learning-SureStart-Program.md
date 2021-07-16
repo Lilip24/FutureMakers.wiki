@@ -42,8 +42,10 @@ _**Reflection Activity: 1. What are 'Tensors' and what are they used for in Mach
 Today I learned more about the specifics of Neural Networks: weights, biases, functions, different types, etc. I also started developing my first NN model, using a Sarcasm Dataset, but ran into a few errors.
 
 ### Day 9 (July 14, 2021)
-Today, I continued with yesterday's NN project, and began the lesson plan on CNNs.
+Today, I continued with yesterday's NN project with the Sarcasm Dataset, and also read through the cheat sheet on CNNs from the self-studying curriculum.
 
 ### Day 10 (July 15, 2021)
+I read through the article the confusion matrixes in ML, and focused on completing the Convolutional Neural Network Tutorial on Kaggle from Day 9. 
 
 ### Day 11 (July 16, 2021)
+Today, I worked on getting all my Day 10 work done: 
