@@ -43,3 +43,7 @@ Today I learned more about the specifics of Neural Networks: weights, biases, fu
 
 ### Day 9 (July 14, 2021)
 Today, I continued with yesterday's NN project, and began the lesson plan on CNNs.
+
+### Day 10 (July 15, 2021)
+
+### Day 11 (July 16, 2021)
