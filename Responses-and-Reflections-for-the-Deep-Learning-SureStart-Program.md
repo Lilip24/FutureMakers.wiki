@@ -45,10 +45,35 @@ Today I learned more about the specifics of Neural Networks: weights, biases, fu
 Today, I continued with yesterday's NN project with the Sarcasm Dataset, and also read through the cheat sheet on CNNs from the self-studying curriculum. It's so exciting to actually see all these concepts and words in an actual machine learning model, and to know that I (somewhat) made it! I can't wait to keep making more projects like these.
 
 ### Day 10 (July 15, 2021)
-I read through the article the confusion matrixes in ML, and focused on completing the Convolutional Neural Network Tutorial on Kaggle from Day 9. This tutorial was so clear and through, and I defitenly understand more about CNNs now. It was also interesting to see the Confusion matrix analytics and how helpful they can be in real life, because I was a bit confused after reading the article. 
+I read through the article the confusion matrixes in ML, and focused on completing the Convolutional Neural Network Tutorial on Kaggle from Day 9. This tutorial was so clear and through, and I defitenly understand more about CNNs now. It was also interesting to see the Confusion matrix analytics and how helpful they can be in real life, because I was a bit confused after reading the article. Finally, I attended a meeting with Crabwalk on how to set realistic goals and how to actually achieve them. It was so exciting to see my goal all planned out, and I can't wait to accomplish it by the end of these six weeks.
 
 ### Day 11 (July 16, 2021)
 Today, I worked on getting all my Day 10 work done: reading through the presentation on algorithmic bias of AI from Stanford and Google AI, playing Survival of the Best Fit and researching more about how AI impacts human resources and hiring processes. 
 
 _**Reflection Activity: 1. How do you think Machine Learning or AI concepts were utilized in the design of this game? 2. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model.**_
 (1) While I think there was definitely a lot of prior coding involved, I think it is possible that a real-time Machine Learning Model was given some of my own 'hiring' decisions, along with the data from the company of my choice, as training data. Either way, it explained all of the problem that many hirers face, the reasons why many companies might chose to use an algorithm and the basic processes of creating this ML model. (I actually researched on the GitHub of Survival of the Best Fit, and I believe that there is an actual real-time model going on behind the scenes!!) (2) One example of a biased AI is the rooted racism in the healthcare system. I read an article by 'Towards Data Science' that described how in 2019, an algorithm used to determine the likeliness of a patients needing more medical assistance favored white patients over people of color. The likeliness was mostly rooted in the patient's history of healthcare cost, and for multiple other reasons, black patients tended to have lower healthcare costs than white people. While it was used on millions of people in the US, it was only until later that researchers were able to intervene. I believe that discriminating socio-economic data simply should not have been included as a variable, given how it has historically been used to prohibit people of color from getting basic medical assistance. In the future, researchers and ML developers should be more mindful about the ripples specific data points can create in their models. 
+
+### Day 12+13 - Weekend (July 17 + 18, 2021)
+Over the Weekend, I caught up on Day 11 work, including reading an article on CNN architecture and the different layers, and completing an introductory dataset practice.
+
+### Day 14 (July 19, 2021)
+Today, I worked on developing a CNN for classifying MNIST datasets from Day 11, and uploaded this code onto my GitHub. During our Daily Meeting with our Head Mentors, we learned about CNNs and their structure: a convolution layer, an activation layer, a pooling layer, and a fully connected layer.
+
+_**Reflection Activity: List the differences between a Convolutional Neural Network and a Fully Connected Neural Network. Discuss layers and their role, and applications of each of the two types of architectures**_  
+
+CNNs:
+- made up of convolutional layers, activation layers, pooling layers, flattening layer, and fully connected layers
+- not every input connects to every output
+- can take in 3D inputs
+- used for recognition and classification of images
+
+Fully Connected NNs:
+- made up of an input layer, activation layer, and output layer
+- each input is connected to each neuron
+- must have modification to the input in order to receive images
+- used for more generalized purposes of regression and classification
+
+### Day 15 (July 20, 2021)
+Today I worked on my Day 14 assignments primarily focused on Loss functions. 
+
+### Day 16 (July 21, 2021)
