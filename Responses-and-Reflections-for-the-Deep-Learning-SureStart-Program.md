@@ -74,6 +74,21 @@ Fully Connected NNs:
 - used for more generalized purposes of regression and classification
 
 ### Day 15 (July 20, 2021)
-Today I worked on my Day 14 assignments primarily focused on Loss functions. 
+Today I worked on my Day 14 assignments primarily focused on Loss functions and Model Optimization. For the lesson plan and action items, I read through a bunch of articles and slides and followed a tutorial for making a simple feed-forward neural network model to predict house prices. 
 
 ### Day 16 (July 21, 2021)
+During our Daliy Meeting with the Deep Mentors, we went continued our discussion on ethical AI, and how to make decisions when collecting our datasets, organizing/cleaning data, and creating new models for the benefit of all people. As part of the Self-Curriculum, I worked on Day 15 items including learning more about activation functions from many articles and tutorials, and more specifically how/when to use specific functions. I also began the Day 16 curriculum by reading through an article on what I can actually do for ethical ML. 
+
+_**Reflection Activity: Write a reflection piece on the advantages of the Rectified Linear activation
+function, along with one use case. **_  
+
+Advantages of ReLU: 
+- pretty computationally simple + efficient
+- capable of outputting a true zero value
+- looks/acts like a linear activation function -> easier to optimize bc its behavior is linear or close to linear
+- less susceptible to vanishing gradients that prevent deep models from being trained
+
+Uses of ReLU:
+- ReLU is often used with Multilayer Perceptron (MLP) and Convolutional Neural Networks (CNN) bc it's less susceptible to problems during training, easier to use with lots of data, and doesn't take as much computations.
+
+### Day 17 (July 22, 2021)
