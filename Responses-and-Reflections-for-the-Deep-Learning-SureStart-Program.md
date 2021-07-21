@@ -80,7 +80,7 @@ Today I worked on my Day 14 assignments primarily focused on Loss functions and 
 During our Daliy Meeting with the Deep Mentors, we went continued our discussion on ethical AI, and how to make decisions when collecting our datasets, organizing/cleaning data, and creating new models for the benefit of all people. As part of the Self-Curriculum, I worked on Day 15 items including learning more about activation functions from many articles and tutorials, and more specifically how/when to use specific functions. I also began the Day 16 curriculum by reading through an article on what I can actually do for ethical ML. 
 
 _**Reflection Activity: Write a reflection piece on the advantages of the Rectified Linear activation
-function, along with one use case. **_  
+function, along with one use case.**_  
 
 Advantages of ReLU: 
 - pretty computationally simple + efficient
