@@ -92,3 +92,7 @@ Uses of ReLU:
 - ReLU is often used with Multilayer Perceptron (MLP) and Convolutional Neural Networks (CNN) bc it's less susceptible to problems during training, easier to use with lots of data, and doesn't take as much computations.
 
 ### Day 17 (July 22, 2021)
+Today I worked on the action item for the Day 16 curriculum: creating a Gender Classification ML Model. While I ran into some difficult errors, I resolved them with help from the Head Mentors and almost finished it. I also attended a fantastic talk by Jennifer Chu-Carroll about the Watson Jeopardy machine, what he really 'understands' about his answers and what applications Watson can help us in the present day. 
+
+### Day 18 (July 23, 2021)
+Today, I finished the Gender Classification model project and uploaded it to my GitHub Page. Additionally, I 
