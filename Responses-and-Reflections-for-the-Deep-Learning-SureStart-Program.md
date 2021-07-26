@@ -95,4 +95,10 @@ Uses of ReLU:
 Today I worked on the action item for the Day 16 curriculum: creating a Gender Classification ML Model. While I ran into some difficult errors, I resolved them with help from the Head Mentors and almost finished it. I also attended a fantastic talk by Jennifer Chu-Carroll about the Watson Jeopardy machine, what he really 'understands' about his answers and what applications Watson can help us in the present day. 
 
 ### Day 18 (July 23, 2021)
-Today, I finished the Gender Classification model project and uploaded it to my GitHub Page. Additionally, I 
+Today, I finished the Gender Classification model project and uploaded it to my GitHub Page. Additionally, I did the Action Item for Day 17: reviewing image classification techniques with Machine Learning. I am so excited to have finished 3 weeks (aka half of the program) and can't wait for the Create-a-thon!
+
+### Day 19+20 - Weekend (July 24 + 25, 2021)
+Over the Weekend, I caught up on Day 17 action item, including completing the Image Classification tutorial and uploading it to my GitHub projects page. 
+
+### Day 21 (July 26, 2021)
+I mostly worked on Day 18's work focused on Overfitting and Regularization. I completed....
