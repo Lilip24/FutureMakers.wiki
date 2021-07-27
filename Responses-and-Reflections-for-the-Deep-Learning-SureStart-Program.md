@@ -101,10 +101,10 @@ Today, I finished the Gender Classification model project and uploaded it to my 
 Over the Weekend, I caught up on Day 17 action item, including completing the Image Classification tutorial and uploading it to my GitHub projects page. 
 
 ### Day 21 (July 26, 2021)
-I mostly worked on Day 18's work focused on Overfitting and Regularization. I read through both articles on how to avoid overfitting and what are the common solutions to overfitting, completed the hands on tutorial about different approaches for handling overfitting in deep learning models, and wrote the ethical reflection for how 
-overfitting deep learning models can be “detrimental to society.
+I mostly worked on Day 18's work focused on Overfitting and Regularization. I read through both articles on how to avoid overfitting and what are the common solutions to overfitting, completed the hands on tutorial about different approaches for handling overfitting in deep learning models, and wrote the ethical reflection for how overfitting deep learning models can be “detrimental to society.
 
-_**Reflection Activity #1: Can you think of one way that an overfit model can be detrimental?**_  
+_**Reflection Activity: Can you think of one way that an overfit model can be detrimental?**_  
 What is the point of an Artificial Intelligence that isn’t really intelligent? What is the point of a Machine Learning Model that doesn’t learn? Simply put, an overfit model is good on paper, but almost useless in practice. What happens if someone develops an algorithm and says that it is highly accurate, but when put into a real-life situation, it completely fails? Some might not suspect anything because on paper the model looks great, and blindly believe it. Some might realize that something’s off, but they might not have the knowledge to articulate their ideas or fix the issue. Some might not even care. In the meantime, the model continues to spew out inaccurate guesses, causing issues left and right. One example is a Computer Vision algorithm that detects facial expressions and predicts emotions. Because the model is overfit, meaning it has memorized its training dataset, it is unable to detect different facial structures, facial expressions, skin tones, etc. It cannot do its job because it cannot understand different faces. Not only is this practically useless, it can also lead to a world of other issues, including discrimination and bias.
 
-_**Reflection Activity #2: What are your observations while changing the loss to regression based functions from the housing prices model?**_  
+### Day 22 (July 27, 2021)
+Today I worked on Day 21's lesson plan and action item about Autoencoders and upsampling. This included....
