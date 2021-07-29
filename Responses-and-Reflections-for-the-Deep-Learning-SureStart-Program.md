@@ -98,7 +98,7 @@ Today I worked on the action item for the Day 16 curriculum: creating a Gender C
 Today, I finished the Gender Classification model project and uploaded it to my GitHub Page. Additionally, I did the Action Item for Day 17: reviewing image classification techniques with Machine Learning. I am so excited to have finished 3 weeks (aka half of the program) and can't wait for the Create-a-thon!
 
 ### Day 19+20 - Weekend (July 24 + 25, 2021)
-Over the Weekend, I caught up on Day 17 action item, including completing the Image Classification tutorial and uploading it to my GitHub projects page. 
+Over the Weekend, I caught up on Day 17 action item, including completing the Image Classification tutorial and letting it run through its epochs. 
 
 ### Day 21 (July 26, 2021)
 I mostly worked on Day 18's work focused on Overfitting and Regularization. I read through both articles on how to avoid overfitting and what are the common solutions to overfitting, completed the hands on tutorial about different approaches for handling overfitting in deep learning models, and wrote the ethical reflection for how overfitting deep learning models can be “detrimental to society.
@@ -110,3 +110,7 @@ What is the point of an Artificial Intelligence that isn’t really intelligent?
 Today I worked on Day 21's lesson plan and action item about Autoencoders and upsampling. This included completing both tutorials, one on  adding upscaling layers and the other on building autoencoders with actual code and visualizations. I have uploaded both to GitHub for my future reference. I also watched Professor Rosalid Picard's TEDTalk on the origins of Affective Computing and read about the EMPath 2020 makeathon at Affectiva, both of which were part of Day 22's lesson plan. 
 
 ### Day 23 (July 28, 2021)
+Today I began working on Day 22's action item by reading through the Speech Emotion Analyzer README and setting up the Audio Recorder for my own voice sample. 
+
+### Day 24 (July 29, 2021)
+Today, I FINALLY was able to complete and upload the Image Classification tutorial about Cats and Dogs. I continued to work on Speech Emotion Analyzer project.
