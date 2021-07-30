@@ -119,6 +119,6 @@ Today, I FINALLY was able to complete and upload the Image Classification tutori
 I completed the Sentiment Analysis Movie Review classifier, applied variations to the model, and committed my code for this NLP model to my GitHub.
 
 _**Write a reflection piece on the ethical implications of big NLP models such as GPT-2.**_
-WRITE HERE
+Some of the ethical implications of big NLP models are that they could misinterpret certain accents or dialects/vernacular languages, such as African-American Vernacular English. Not only would this mean specific words or specific meanings would be ignored or misunderstood, but such bias could make it difficult or even inaccessible for certain groups of people. I know that my own mother, who still has a Russian accent after living in the United States for over 20 years, is sometimes disregarded by our Alexa, while my sister, my father and I are completely understood. This is by no means a detrimental issue, but it shows how ethics especially need to be considered with Natural Language Processing and how NLP could have bigger impacts when brought to a bigger model with a bigger scale. 
 
 I also worked on Day 24's self-curriculum, including watching Rana El Kaliouby's TED Talk and starting the tutorial on the emotion detection project using OpenCV.
