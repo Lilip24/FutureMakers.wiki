@@ -113,4 +113,12 @@ Today I worked on Day 21's lesson plan and action item about Autoencoders and up
 Today I began working on Day 22's action item by reading through the Speech Emotion Analyzer README and setting up the Audio Recorder for my own voice sample. 
 
 ### Day 24 (July 29, 2021)
-Today, I FINALLY was able to complete and upload the Image Classification tutorial about Cats and Dogs. I continued to work on Speech Emotion Analyzer project.
+Today, I FINALLY was able to complete and upload the Image Classification tutorial about Cats and Dogs. I continued to work on Speech Emotion Analyzer project. 
+
+### Day 25 (July 30, 2021)
+I completed the Sentiment Analysis Movie Review classifier, applied variations to the model, and committed my code for this NLP model to my GitHub.
+
+_**Write a reflection piece on the ethical implications of big NLP models such as GPT-2.**_
+WRITE HERE
+
+I also worked on Day 24's self-curriculum, including watching Rana El Kaliouby's TED Talk and starting the tutorial on the emotion detection project using OpenCV.
